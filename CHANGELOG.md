@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.0.2 - 2026-12-22
+
+Eren Xiters Panel v1.0.2
+
+Tatsuya Boost added to Exploits.
+
+What's changed:
+- Added Tatsuya Boost under the Exploits section.
+- Detects a dash or sprint speed spike and applies a temporary movement boost.
+- Restores the original speed value automatically when the boost ends or the feature is turned off.
+- Added live state display: Off / Armed / Boost Active.
+- Tatsuya Boost setting is saved with your panel settings.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.0.1 - 2026-12-22
 
 Eren Xiters Panel v1.0.1
