@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.0.3 - 2026-12-23
+
+Eren Xiters Panel v1.0.3
+
+New combat tools, improved visibility detection and panel protection.
+
+What's changed:
+- Added Aim Visible V2 under Combat: tracks visible enemies inside your FOV while holding LMB, with FOV, distance, smoothness, aim delay, hitbox, Visible Only and Require On Screen options.
+- Added Sniper Scope - Internal under Combat: tracks the closest enemy in FOV while a sniper scope is open, with sniper-rifle support and an All Sniper Scope FOV option.
+- Visible Check now uses real wall and cover visibility. Non-visible enemies keep their normal ESP colors and are marked with a small red dot above the head.
+- Added Teleport Wall under Exploits with adjustable step distance and a toggle keybind.
+- Added Keybind Overlay under Visuals > Render, enabled by default.
+- Improved backend reconnect: the panel re-attaches automatically when Free Fire restarts.
+- Improved stability and CPU usage for visibility detection.
+- Added executable protection to the panel build.
+- Removed Item Spawner, Teleport Mark, Down Player and Climb Up.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.0.2 - 2026-12-22
 
 Eren Xiters Panel v1.0.2
