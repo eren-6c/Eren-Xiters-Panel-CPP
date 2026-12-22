@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.0.1 - 2026-12-22
+
+Eren Xiters Panel v1.0.1
+
+Updated offsets for the latest Free Fire build.
+
+What's changed:
+- Refreshed player, camera, aim, weapon, map and joystick offsets.
+- Updated Global, India and MAX offset profiles.
+- Stability improvements for the current game build.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.0.0 - 2026-12-22
 
 Eren Xiters Panel v1.0.0
