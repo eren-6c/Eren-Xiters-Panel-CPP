@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "game_version": "1.135.1",
+  "force_update": true,
+  "asset_name": "Er-Corporation.exe",
+  "sha256": "eff4a5579927c1c96789c1fd25f6cd2052674e4e4fe3e568fd07d886c4284542",
+  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.0.0/Er-Corporation.exe",
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.0.0",
+  "changelog_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/blob/main/CHANGELOG.md",
+  "published_at": "2026-12-22T10:16:40+00:00",
+  "notes": "Eren Xiters Panel v1.0.0\n\nWhat's new:\n- Required auto-update system added. Newer releases now download and install automatically when you open the panel.\n- Enemy Map ESP added: live enemy markers on the minimap and open big map (enable under Visuals > Render).\n- Backend panel updated: Connect / Disconnect now reflects the live connection state, with accurate package and address reset.\n- UI and branding refresh: cleaner titlebar, upgraded logo, and your current theme colors are now the default setup.\n\nImportant:\n- Free Fire updates can break older builds. When a newer version is available, the panel will require the update before continuing.\n- Always use the latest release."
+}
