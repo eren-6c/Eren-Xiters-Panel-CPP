@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.0.4 - 2026-12-23
+
+Eren Xiters Panel v1.0.4
+
+Cleaner update screen.
+
+What's changed:
+- The Update Required prompt now opens in its own compact window instead of inside the full panel menu.
+- Removed the large dark menu background behind the update card, so only the update card is shown.
+- The panel will auto-update to this version on next launch.
+
 ## v1.0.3 - 2026-12-23
 
 Eren Xiters Panel v1.0.3
