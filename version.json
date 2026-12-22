@@ -1,13 +1,13 @@
 {
-  "version": "1.0.2",
-  "tag": "v1.0.2",
+  "version": "1.0.3",
+  "tag": "v1.0.3",
   "game_version": "1.135.1",
   "force_update": true,
   "asset_name": "Er-Corporation.exe",
-  "sha256": "b2f622f45dcfa55cfb7944dd4b806179b366bcfdd731a28d7f9e9331484bd801",
-  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.0.2/Er-Corporation.exe",
-  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.0.2",
+  "sha256": "13ea4432c88750b048cae0fcf99f65ae91f539d01c66b2de426210f8545c67ef",
+  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.0.3/Er-Corporation.exe",
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.0.3",
   "changelog_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/blob/main/CHANGELOG.md",
-  "published_at": "2026-12-22T13:47:05+00:00",
-  "notes": "Eren Xiters Panel v1.0.2\n\nTatsuya Boost added to Exploits.\n\nWhat's changed:\n- Added Tatsuya Boost under the Exploits section.\n- Detects a dash or sprint speed spike and applies a temporary movement boost.\n- Restores the original speed value automatically when the boost ends or the feature is turned off.\n- Added live state display: Off / Armed / Boost Active.\n- Tatsuya Boost setting is saved with your panel settings.\n\nThe panel will auto-update to this version on next launch."
+  "published_at": "2026-12-22T23:37:34+00:00",
+  "notes": "Eren Xiters Panel v1.0.3\n\nNew combat tools, improved visibility detection and panel protection.\n\nWhat's changed:\n- Added Aim Visible V2 under Combat: tracks visible enemies inside your FOV while holding LMB, with FOV, distance, smoothness, aim delay, hitbox, Visible Only and Require On Screen options.\n- Added Sniper Scope - Internal under Combat: tracks the closest enemy in FOV while a sniper scope is open, with sniper-rifle support and an All Sniper Scope FOV option.\n- Visible Check now uses real wall and cover visibility. Non-visible enemies keep their normal ESP colors and are marked with a small red dot above the head.\n- Added Teleport Wall under Exploits with adjustable step distance and a toggle keybind.\n- Added Keybind Overlay under Visuals > Render, enabled by default.\n- Improved backend reconnect: the panel re-attaches automatically when Free Fire restarts.\n- Improved stability and CPU usage for visibility detection.\n- Added executable protection to the panel build.\n- Removed Item Spawner, Teleport Mark, Down Player and Climb Up.\n\nThe panel will auto-update to this version on next launch."
 }
