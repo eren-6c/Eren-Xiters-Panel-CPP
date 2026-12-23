@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.0.5 - 2026-12-24
+
+Eren Xiters Panel v1.0.5
+
+Refurbished interface, account overview and branding update.
+
+What's changed:
+- Redesigned Login page, Main Menu and Update screen with a new animated background.
+- Added an account panel in the menu showing account level, expiry / time left, devices and reseller.
+- Dark mode is now the default, with a new cream and charcoal accent palette (#EDE6D8 / #2B2A28), accent swatches and a randomize button.
+- Accounts without an expiry (N/A) now show "Lifetime".
+- Branding now displays as "Eren Xiters" by default; reseller accounts show the reseller name.
+- Improved login and account flow.
+- Reduced background CPU/GPU usage when idle or covered, with GPU memory cleanup while minimized.
+- Teleport Wall demo video attached to the Discord announcement.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.0.4 - 2026-12-23
 
 Eren Xiters Panel v1.0.4
