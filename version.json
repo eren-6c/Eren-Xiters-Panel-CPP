@@ -1,13 +1,13 @@
 {
-  "version": "1.0.6",
-  "tag": "v1.0.6",
+  "version": "1.0.7",
+  "tag": "v1.0.7",
   "game_version": "1.135.1",
   "force_update": true,
   "asset_name": "Er-Corporation.exe",
-  "sha256": "d423e3636a8dc1b3bb6704ff672e329b9f560282fcbff1f1b37af286b216ca50",
-  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.0.6/Er-Corporation.exe",
-  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.0.6",
+  "sha256": "02ab4c44b86f59ca7eb77631b31ad172b91be6de91150c0c9751bb7d854d5f88",
+  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.0.7/Er-Corporation.exe",
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.0.7",
   "changelog_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/blob/main/CHANGELOG.md",
-  "published_at": "2026-12-24T00:10:52+00:00",
-  "notes": "Eren Xiters Panel v1.0.6\n\nMulti-language support and a more responsive close.\n\nWhat's changed:\n- Added a Language selector in the System tab with 13 languages: English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Spanish, Portuguese, Russian, German, French, Turkish, Indonesian and Vietnamese.\n- Translated the login screen, menu pages, feature labels, dropdown options, status text, account panel, color picker and update screen.\n- Language selection is saved and restored on the next launch.\n- Fixed the panel freezing when closing it with the X button while the backend was still connecting to the emulator.\n\nThe panel will auto-update to this version on next launch."
+  "published_at": "2026-12-24T14:50:46+00:00",
+  "notes": "Eren Xiters Panel v1.0.7\n\nKhmer language, automatic language detection, background mode and capture protection.\n\nWhat's changed:\n- Added Khmer (\u1797\u17b6\u179f\u17b6\u1781\u17d2\u1798\u17c2\u179a) as the 14th panel language.\n- The panel now follows your Windows display language on launch until you pick a language manually; manual choices are saved.\n- Added Background mode in System: hide the panel with F12 (or a custom keybind) while the overlay stays active.\n- Added Hide ESP in capture to keep the overlay out of screenshots and recordings.\n- Improved Visible Check so the visibility helper retries if the game is not ready yet.\n\nThe panel will auto-update to this version on next launch."
 }
