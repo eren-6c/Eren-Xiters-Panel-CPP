@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.0.8 - 2026-12-24
+
+Eren Xiters Panel v1.0.8
+
+Redesigned Feedback tab with a new report form and a replies list.
+
+What's changed:
+- New Feedback tab design with a cleaner report form: pick a type (Bug, Idea, Question, Other), add a title and details.
+- New My reports card: your last 20 reports with status, replies from Er Corporation and dates.
+- Filter reports by All, Open or Done, and refresh the list at any time.
+- Reports are listed newest first and the list refreshes right after you send one.
+- The title and details fields limit input length and show a clear success or error message when sending.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.0.7 - 2026-12-24
 
 Eren Xiters Panel v1.0.7
