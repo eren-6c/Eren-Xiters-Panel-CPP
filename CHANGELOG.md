@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.0.6 - 2026-12-24
+
+Eren Xiters Panel v1.0.6
+
+Multi-language support and a more responsive close.
+
+What's changed:
+- Added a Language selector in the System tab with 13 languages: English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Spanish, Portuguese, Russian, German, French, Turkish, Indonesian and Vietnamese.
+- Translated the login screen, menu pages, feature labels, dropdown options, status text, account panel, color picker and update screen.
+- Language selection is saved and restored on the next launch.
+- Fixed the panel freezing when closing it with the X button while the backend was still connecting to the emulator.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.0.5 - 2026-12-24
 
 Eren Xiters Panel v1.0.5
