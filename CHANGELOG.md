@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.0.9 - 2026-12-25
+
+Eren Xiters Panel v1.0.9
+
+Combat layout tweak and cleaner System cards.
+
+What's changed:
+- Combat: Sniper Scope - Internal card moved to the left column, next to Rage aimbot and Silent aim.
+- Renamed the card to "Sniper Scope - Internal".
+- System: Backend, Language and Session cards no longer show an on/off switch (they are status and action cards, not features).
+- The collapse arrow on those three cards is now aligned to the right edge of the card.
+- All panel languages updated for the renamed card.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.0.8 - 2026-12-24
 
 Eren Xiters Panel v1.0.8
