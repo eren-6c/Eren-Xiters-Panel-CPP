@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.0.7 - 2026-12-24
+
+Eren Xiters Panel v1.0.7
+
+Khmer language, automatic language detection, background mode and capture protection.
+
+What's changed:
+- Added Khmer (ភាសាខ្មែរ) as the 14th panel language.
+- The panel now follows your Windows display language on launch until you pick a language manually; manual choices are saved.
+- Added Background mode in System: hide the panel with F12 (or a custom keybind) while the overlay stays active.
+- Added Hide ESP in capture to keep the overlay out of screenshots and recordings.
+- Improved Visible Check so the visibility helper retries if the game is not ready yet.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.0.6 - 2026-12-24
 
 Eren Xiters Panel v1.0.6
