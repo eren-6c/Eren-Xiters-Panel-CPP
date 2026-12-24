@@ -1,13 +1,13 @@
 {
-  "version": "1.0.5",
-  "tag": "v1.0.5",
+  "version": "1.0.6",
+  "tag": "v1.0.6",
   "game_version": "1.135.1",
   "force_update": true,
   "asset_name": "Er-Corporation.exe",
-  "sha256": "28d2c04cda8833c6fcc916783b8f03f56383c87d98d398062d98d93d980ab394",
-  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.0.5/Er-Corporation.exe",
-  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.0.5",
+  "sha256": "d423e3636a8dc1b3bb6704ff672e329b9f560282fcbff1f1b37af286b216ca50",
+  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.0.6/Er-Corporation.exe",
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.0.6",
   "changelog_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/blob/main/CHANGELOG.md",
-  "published_at": "2026-12-23T21:48:30+00:00",
-  "notes": "Eren Xiters Panel v1.0.5\n\nRefurbished interface, account overview and branding update.\n\nWhat's changed:\n- Redesigned Login page, Main Menu and Update screen with a new animated background.\n- Added an account panel in the menu showing account level, expiry / time left, devices and reseller.\n- Dark mode is now the default, with a new cream and charcoal accent palette (#EDE6D8 / #2B2A28), accent swatches and a randomize button.\n- Accounts without an expiry (N/A) now show \"Lifetime\".\n- Branding now displays as \"Eren Xiters\" by default; reseller accounts show the reseller name.\n- Improved login and account flow.\n- Reduced background CPU/GPU usage when idle or covered, with GPU memory cleanup while minimized.\n- Teleport Wall demo video attached to the Discord announcement.\n\nThe panel will auto-update to this version on next launch."
+  "published_at": "2026-12-24T00:10:52+00:00",
+  "notes": "Eren Xiters Panel v1.0.6\n\nMulti-language support and a more responsive close.\n\nWhat's changed:\n- Added a Language selector in the System tab with 13 languages: English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Spanish, Portuguese, Russian, German, French, Turkish, Indonesian and Vietnamese.\n- Translated the login screen, menu pages, feature labels, dropdown options, status text, account panel, color picker and update screen.\n- Language selection is saved and restored on the next launch.\n- Fixed the panel freezing when closing it with the X button while the backend was still connecting to the emulator.\n\nThe panel will auto-update to this version on next launch."
 }
