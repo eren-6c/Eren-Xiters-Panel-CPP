@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.1.2 - 2026-12-25
+
+Eren Xiters Panel v1.1.2
+
+Cleaner General chat.
+
+What's changed:
+- General chat now censors bad words.
+- Messages show the filtered text as soon as the server accepts them.
+- Announcements, clickable links and free-account read-only mode stay the same.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.1 - 2026-12-25
 
 Eren Xiters Panel v1.1.1
