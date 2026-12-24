@@ -1,13 +1,13 @@
 {
-  "version": "1.0.8",
-  "tag": "v1.0.8",
+  "version": "1.0.9",
+  "tag": "v1.0.9",
   "game_version": "1.135.1",
   "force_update": true,
   "asset_name": "Er-Corporation.exe",
-  "sha256": "00de2a8e6eba47c1bdc38bd94e318387405bee96bfed00d00226bbfa74688526",
-  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.0.8/Er-Corporation.exe",
-  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.0.8",
+  "sha256": "8c99d5d0e13b9da8e3ec98a4c7e01edc7f145251d6c41c1c167f01d2fe24e819",
+  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.0.9/Er-Corporation.exe",
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.0.9",
   "changelog_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/blob/main/CHANGELOG.md",
-  "published_at": "2026-12-24T18:32:28+00:00",
-  "notes": "Eren Xiters Panel v1.0.8\n\nRedesigned Feedback tab with a new report form and a replies list.\n\nWhat's changed:\n- New Feedback tab design with a cleaner report form: pick a type (Bug, Idea, Question, Other), add a title and details.\n- New My reports card: your last 20 reports with status, replies from Er Corporation and dates.\n- Filter reports by All, Open or Done, and refresh the list at any time.\n- Reports are listed newest first and the list refreshes right after you send one.\n- The title and details fields limit input length and show a clear success or error message when sending.\n\nThe panel will auto-update to this version on next launch."
+  "published_at": "2026-12-24T20:11:40+00:00",
+  "notes": "Eren Xiters Panel v1.0.9\n\nCombat layout tweak and cleaner System cards.\n\nWhat's changed:\n- Combat: Sniper Scope - Internal card moved to the left column, next to Rage aimbot and Silent aim.\n- Renamed the card to \"Sniper Scope - Internal\".\n- System: Backend, Language and Session cards no longer show an on/off switch (they are status and action cards, not features).\n- The collapse arrow on those three cards is now aligned to the right edge of the card.\n- All panel languages updated for the renamed card.\n\nThe panel will auto-update to this version on next launch."
 }
