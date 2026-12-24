@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.1.1 - 2026-12-25
+
+Eren Xiters Panel v1.1.1
+
+Chat is now read-only for free accounts.
+
+What's changed:
+- Free panel accounts (hwid free) can no longer send messages in Chat.
+- Free accounts can still read General chat and Announcements; the message box is replaced with a read-only notice.
+- Paid accounts keep full chat: send, reply and retry.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.0 - 2026-12-25
 
 Eren Xiters Panel v1.1.0
