@@ -1,13 +1,13 @@
 {
-  "version": "1.1.1",
-  "tag": "v1.1.1",
+  "version": "1.1.2",
+  "tag": "v1.1.2",
   "game_version": "1.135.1",
   "force_update": true,
   "asset_name": "Er-Corporation.exe",
-  "sha256": "ceba5bf6d12cb47bdf9c64834267c0885ff52605a7025718a9211bca3d72d22a",
-  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.1.1/Er-Corporation.exe",
-  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.1.1",
+  "sha256": "2e364cee67fcc5175bff55d3ab08f28a13d5578bf442b388dd6158cdc99c2d80",
+  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.1.2/Er-Corporation.exe",
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.1.2",
   "changelog_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/blob/main/CHANGELOG.md",
-  "published_at": "2026-12-24T21:16:02+00:00",
-  "notes": "Eren Xiters Panel v1.1.1\n\nChat is now read-only for free accounts.\n\nWhat's changed:\n- Free panel accounts (hwid free) can no longer send messages in Chat.\n- Free accounts can still read General chat and Announcements; the message box is replaced with a read-only notice.\n- Paid accounts keep full chat: send, reply and retry.\n\nThe panel will auto-update to this version on next launch."
+  "published_at": "2026-12-24T21:37:48+00:00",
+  "notes": "Eren Xiters Panel v1.1.2\n\nCleaner General chat.\n\nWhat's changed:\n- General chat now censors bad words.\n- Messages show the filtered text as soon as the server accepts them.\n- Announcements, clickable links and free-account read-only mode stay the same.\n\nThe panel will auto-update to this version on next launch."
 }
