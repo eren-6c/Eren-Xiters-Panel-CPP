@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.1.0 - 2026-12-25
+
+Eren Xiters Panel v1.1.0
+
+The panel now has Chat.
+
+What's new:
+- Chat tab: General chat for all users and Announcements from Er Corporation.
+- Announcements fill the card cleanly and no longer have an empty message box.
+- Links in chat messages are clickable and open in your browser.
+- Unread messages show as a badge on the Chat tab.
+- Reply, copy and retry are built into the chat.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.0.9 - 2026-12-25
 
 Eren Xiters Panel v1.0.9
