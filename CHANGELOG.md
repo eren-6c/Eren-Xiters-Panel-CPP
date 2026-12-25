@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.1.3 - 2026-12-25
+
+Eren Xiters Panel v1.1.3
+
+Downloads, chat sounds and low power mode.
+
+What's new:
+- New Downloads card on System: Free Fire, Free Fire India and Free Fire MAX OB56 APKs, each with its size and a Download button that opens in your browser.
+- New chat notification sounds: two soft notes for messages and three for announcements. Muted chats stay quiet, and sounds work while the panel is minimized or in background mode.
+- New Low power mode on System: turns off the photo and menu animations, skips unchanged frames and releases unused memory to save CPU, GPU and RAM.
+- Low power mode is saved between launches.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.2 - 2026-12-25
 
 Eren Xiters Panel v1.1.2
