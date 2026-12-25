@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.1.4 - 2026-12-26
+
+Eren Xiters Panel v1.1.4
+
+Fixes and stability improvements.
+
+- Fixed the panel exit process so it closes cleanly.
+- General stability and reliability improvements.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.3 - 2026-12-25
 
 Eren Xiters Panel v1.1.3
