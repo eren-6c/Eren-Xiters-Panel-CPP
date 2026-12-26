@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.1.9 - 2026-12-27
+
+Eren Xiters Panel v1.1.9
+
+Important:
+- Aimbot AI is now marked Blacklist. Best not to use it until we fix it.
+
+What's new:
+- Added the Blacklist status label and marked Aimbot AI as Blacklist.
+- Fixes and stability improvements.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.8 - 2026-12-26
 
 Eren Xiters Panel v1.1.8
