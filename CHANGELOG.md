@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.1.5 - 2026-12-26
+
+Eren Xiters Panel v1.1.5
+
+Improvements:
+- Turning Master ESP off now completely removes the in-game overlay for better FPS.
+- Aimbot AI and other non-overlay features continue working normally with the overlay off.
+- Performance and stability improvements.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.4 - 2026-12-26
 
 Eren Xiters Panel v1.1.4
