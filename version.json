@@ -1,13 +1,13 @@
 {
-  "version": "1.1.5",
-  "tag": "v1.1.5",
+  "version": "1.1.6",
+  "tag": "v1.1.6",
   "game_version": "1.135.1",
   "force_update": true,
   "asset_name": "Er-Corporation.exe",
-  "sha256": "65a66aaeccf2d7e5b1765d672dceb674872be7596270a06d3ff629cbd7c8057e",
-  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.1.5/Er-Corporation.exe",
-  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.1.5",
+  "sha256": "0040aa839e0fb8fcdab45c1c6a10b9c9ce21ba62ad13cd590bf30dafdcc0d8a3",
+  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.1.6/Er-Corporation.exe",
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.1.6",
   "changelog_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/blob/main/CHANGELOG.md",
-  "published_at": "2026-12-26T13:43:50+00:00",
-  "notes": "Eren Xiters Panel v1.1.5\n\nImprovements:\n- Turning Master ESP off now completely removes the in-game overlay for better FPS.\n- Aimbot AI and other non-overlay features continue working normally with the overlay off.\n- Performance and stability improvements.\n\nThe panel will auto-update to this version on next launch."
+  "published_at": "2026-12-26T15:46:33+00:00",
+  "notes": "Eren Xiters Panel v1.1.6\n\nFixes:\n- Fixed startup with Master ESP off: Aimbot AI and other features now work immediately without toggling Master ESP on and off.\n- Turning Master ESP off still completely removes the in-game overlay for better FPS.\n- Performance and stability improvements.\n\nThe panel will auto-update to this version on next launch."
 }
