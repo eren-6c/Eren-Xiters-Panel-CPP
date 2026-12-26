@@ -1,13 +1,13 @@
 {
-  "version": "1.1.8",
-  "tag": "v1.1.8",
+  "version": "1.1.9",
+  "tag": "v1.1.9",
   "game_version": "1.135.1",
   "force_update": true,
   "asset_name": "Er-Corporation.exe",
-  "sha256": "6c391eaf9bcbae8e2c0bcadb0cf8a1e203b687e412fb4fd4fb6640578663f3c8",
-  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.1.8/Er-Corporation.exe",
-  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.1.8",
+  "sha256": "37ac75a1ccdf8893d2b9ea2ee159eb83f27109d36c10ac78b0dd3f34bc9ee887",
+  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.1.9/Er-Corporation.exe",
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.1.9",
   "changelog_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/blob/main/CHANGELOG.md",
-  "published_at": "2026-12-26T18:31:40+00:00",
-  "notes": "Eren Xiters Panel v1.1.8\n\nWhat's new:\n- Feature cards now show a status label: Safe, Risk, Ban, Test Needed, High Risk or Not Working.\n- Fixed the Copy button in Chat > Announcements so it sits inside the announcement bubble and is fully clickable.\n- Fixes and stability improvements.\n\nThe panel will auto-update to this version on next launch."
+  "published_at": "2026-12-26T20:06:35+00:00",
+  "notes": "Eren Xiters Panel v1.1.9\n\nImportant:\n- Aimbot AI is now marked Blacklist. Best not to use it until we fix it.\n\nWhat's new:\n- Added the Blacklist status label and marked Aimbot AI as Blacklist.\n- Fixes and stability improvements.\n\nThe panel will auto-update to this version on next launch."
 }
