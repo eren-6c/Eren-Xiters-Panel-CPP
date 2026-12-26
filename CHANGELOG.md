@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.1.6 - 2026-12-26
+
+Eren Xiters Panel v1.1.6
+
+Fixes:
+- Fixed startup with Master ESP off: Aimbot AI and other features now work immediately without toggling Master ESP on and off.
+- Turning Master ESP off still completely removes the in-game overlay for better FPS.
+- Performance and stability improvements.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.5 - 2026-12-26
 
 Eren Xiters Panel v1.1.5
