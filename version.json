@@ -1,13 +1,13 @@
 {
-  "version": "1.1.6",
-  "tag": "v1.1.6",
+  "version": "1.1.7",
+  "tag": "v1.1.7",
   "game_version": "1.135.1",
   "force_update": true,
   "asset_name": "Er-Corporation.exe",
-  "sha256": "0040aa839e0fb8fcdab45c1c6a10b9c9ce21ba62ad13cd590bf30dafdcc0d8a3",
-  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.1.6/Er-Corporation.exe",
-  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.1.6",
+  "sha256": "78820a7eebf66a1201d70ce4cff4eb4081b51ecbd765bf6b8e60a1803365f965",
+  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.1.7/Er-Corporation.exe",
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.1.7",
   "changelog_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/blob/main/CHANGELOG.md",
-  "published_at": "2026-12-26T15:46:33+00:00",
-  "notes": "Eren Xiters Panel v1.1.6\n\nFixes:\n- Fixed startup with Master ESP off: Aimbot AI and other features now work immediately without toggling Master ESP on and off.\n- Turning Master ESP off still completely removes the in-game overlay for better FPS.\n- Performance and stability improvements.\n\nThe panel will auto-update to this version on next launch."
+  "published_at": "2026-12-26T17:36:27+00:00",
+  "notes": "Eren Xiters Panel v1.1.7\n\nRegister, Loot ESP filters and a cleaner ESP.\n\nWhat's new:\n- Register directly from the login screen with a license key. After activation the panel signs in automatically.\n- New Loot Filter for Loot ESP: search, category views and per-item toggles, saved between launches.\n- Redesigned ESP: cleaner boxes, health bar, labels, skeleton and weapon icons, and the box now covers the full head.\n- Turkish letters and typographic marks now display correctly.\n- Fixes and stability improvements.\n\nThe panel will auto-update to this version on next launch."
 }
