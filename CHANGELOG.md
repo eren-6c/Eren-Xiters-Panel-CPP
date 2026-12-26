@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.1.8 - 2026-12-26
+
+Eren Xiters Panel v1.1.8
+
+What's new:
+- Feature cards now show a status label: Safe, Risk, Ban, Test Needed, High Risk or Not Working.
+- Fixed the Copy button in Chat > Announcements so it sits inside the announcement bubble and is fully clickable.
+- Fixes and stability improvements.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.7 - 2026-12-26
 
 Eren Xiters Panel v1.1.7
