@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.1.7 - 2026-12-26
+
+Eren Xiters Panel v1.1.7
+
+Register, Loot ESP filters and a cleaner ESP.
+
+What's new:
+- Register directly from the login screen with a license key. After activation the panel signs in automatically.
+- New Loot Filter for Loot ESP: search, category views and per-item toggles, saved between launches.
+- Redesigned ESP: cleaner boxes, health bar, labels, skeleton and weapon icons, and the box now covers the full head.
+- Turkish letters and typographic marks now display correctly.
+- Fixes and stability improvements.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.6 - 2026-12-26
 
 Eren Xiters Panel v1.1.6
