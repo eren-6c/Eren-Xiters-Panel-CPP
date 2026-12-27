@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.1.10 - 2026-12-27
+
+Eren Xiters Panel v1.1.10
+
+What's new:
+- Replaced Aimbot AI with the new safe version.
+- Aimbot AI is now marked Safe.
+- Fixes and stability improvements.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.9 - 2026-12-27
 
 Eren Xiters Panel v1.1.9
