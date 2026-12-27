@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.1.11 - 2026-12-28
+
+Eren Xiters Panel v1.1.11
+
+What's new:
+- Free Fire, Free Fire India and Free Fire MAX are now detected automatically.
+- Improved support for 64-bit game builds.
+- Fixed the panel not closing cleanly in some cases.
+- Fixes and stability improvements.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.10 - 2026-12-27
 
 Eren Xiters Panel v1.1.10
