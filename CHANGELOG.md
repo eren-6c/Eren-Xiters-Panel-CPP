@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.1.12 - 2026-12-29
+
+Eren Xiters Panel v1.1.12
+
+What's new:
+- Complete ESP overhaul with the new Imgui-Raid renderer.
+- New ESP styling: box styles, line styles, box fill, glow, rainbow, off-screen markers and motion smoothing.
+- New Unity ESP for pets and graphics edits: camera FOV, far clip and shadow control.
+- Upgraded labels: rank, weapon icon and name, health bar placement and text styles.
+- Improved raycast visibility check with custom colors and Wukong mode.
+- Loot ESP improvements with label styles and per-item filters.
+- Fixes and stability improvements.
+
+The panel will auto-update to this version on next launch.
+
 ## v1.1.11 - 2026-12-28
 
 Eren Xiters Panel v1.1.11
