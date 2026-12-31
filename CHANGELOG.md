@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.1.13 - 2027-01-01
+
+Eren Xiters Panel v1.1.13
+
+What's new:
+- Added Collider Aimbot on the Combat page, replacing Aimbot AI.
+- Collider Aimbot locks the nearest head collider while the trigger is held and restores the original value on release.
+- Improved aim systems: Rage live-shot rotation writes, Aimbot Visible host-only bone redirect with selectable bone, and Aim Visible V2 live rotation writes.
+- Added Aimbot External host-side aim patch on the External page.
+- Fixes and stability improvements.
+
+Older versions will auto-update to this version on next launch.
+
 ## v1.1.12 - 2026-12-29
 
 Eren Xiters Panel v1.1.12
