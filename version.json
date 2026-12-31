@@ -1,13 +1,13 @@
 {
-  "version": "1.1.12",
-  "tag": "v1.1.12",
+  "version": "1.1.13",
+  "tag": "v1.1.13",
   "game_version": "1.135.1",
   "force_update": true,
   "asset_name": "Er-Corporation.exe",
-  "sha256": "4707e390b2d5bafc49091bbe6abfd26c82e8b8a32858e8f1d207826626957f58",
-  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.1.12/Er-Corporation.exe",
-  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.1.12",
+  "sha256": "aed9c52c3bb99940020d1dbe8896c7abfd33f2e19364a862f8d0fed4d3493919",
+  "download_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/download/v1.1.13/Er-Corporation.exe",
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/releases/tag/v1.1.13",
   "changelog_url": "https://github.com/eren-6c/Eren-Xiters-Panel-CPP/blob/main/CHANGELOG.md",
-  "published_at": "2026-12-28T20:23:52+00:00",
-  "notes": "Eren Xiters Panel v1.1.12\n\nWhat's new:\n- Complete ESP overhaul with the new Imgui-Raid renderer.\n- New ESP styling: box styles, line styles, box fill, glow, rainbow, off-screen markers and motion smoothing.\n- New Unity ESP for pets and graphics edits: camera FOV, far clip and shadow control.\n- Upgraded labels: rank, weapon icon and name, health bar placement and text styles.\n- Improved raycast visibility check with custom colors and Wukong mode.\n- Loot ESP improvements with label styles and per-item filters.\n- Fixes and stability improvements.\n\nThe panel will auto-update to this version on next launch."
+  "published_at": "2026-12-31T21:15:41+00:00",
+  "notes": "Eren Xiters Panel v1.1.13\n\nWhat's new:\n- Added Collider Aimbot on the Combat page, replacing Aimbot AI.\n- Collider Aimbot locks the nearest head collider while the trigger is held and restores the original value on release.\n- Improved aim systems: Rage live-shot rotation writes, Aimbot Visible host-only bone redirect with selectable bone, and Aim Visible V2 live rotation writes.\n- Added Aimbot External host-side aim patch on the External page.\n- Fixes and stability improvements.\n\nOlder versions will auto-update to this version on next launch."
 }
